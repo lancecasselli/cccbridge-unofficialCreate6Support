@@ -1,0 +1,7 @@
+{
+  "java.jdt.ls.java.home": "C:\\Tools\\jdk21.0.10_7",
+  "terminal.integrated.env.windows": {
+    "JAVA_HOME": "C:\\Tools\\jdk21.0.10_7",
+    "PATH": "C:\\Tools\\jdk21.0.10_7\\bin;${env:PATH}"
+  }
+}

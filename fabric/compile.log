@@ -1,0 +1,115 @@
+
+> Configure project :
+Fabric Loom: 1.10.4
+
+> Task :compileJava
+/workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/create/behaviour/LuaScrollValueBehaviour.java:10: error: cannot find symbol
+import com.simibubi.create.foundation.utility.Components;
+                                             ^
+  symbol:   class Components
+  location: package com.simibubi.create.foundation.utility
+/workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/create/behaviour/AnimatronicInteractionBehaviour.java:8: error: cannot find symbol
+import com.simibubi.create.content.contraptions.behaviour.MovingInteractionBehaviour;
+                                                         ^
+  symbol:   class MovingInteractionBehaviour
+  location: package com.simibubi.create.content.contraptions.behaviour
+/workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/create/behaviour/AnimatronicInteractionBehaviour.java:15: error: cannot find symbol
+import com.simibubi.create.foundation.utility.Iterate;
+                                             ^
+  symbol:   class Iterate
+  location: package com.simibubi.create.foundation.utility
+/workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/create/behaviour/AnimatronicInteractionBehaviour.java:16: error: cannot find symbol
+import com.simibubi.create.foundation.utility.Lang;
+                                             ^
+  symbol:   class Lang
+  location: package com.simibubi.create.foundation.utility
+/workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/create/behaviour/AnimatronicInteractionBehaviour.java:26: error: cannot find symbol
+public class AnimatronicInteractionBehaviour extends MovingInteractionBehaviour {
+                                                     ^
+  symbol: class MovingInteractionBehaviour
+/workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/create/display/SourceBlockDisplaySource.java:7: error: cannot find symbol
+import com.simibubi.create.content.redstone.displayLink.source.DisplaySource;
+                                                              ^
+  symbol:   class DisplaySource
+  location: package com.simibubi.create.content.redstone.displayLink.source
+/workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/create/display/SourceBlockDisplaySource.java:15: error: cannot find symbol
+public class SourceBlockDisplaySource extends DisplaySource {
+                                              ^
+  symbol: class DisplaySource
+/workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/minecraft/TweakedBlockItem.java:4: error: cannot find symbol
+import com.simibubi.create.foundation.utility.LangNumberFormat;
+                                             ^
+  symbol:   class LangNumberFormat
+  location: package com.simibubi.create.foundation.utility
+/workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/modloader/CCCBridge.java:7: error: cannot find symbol
+import com.simibubi.create.content.redstone.displayLink.AllDisplayBehaviours;
+                                                       ^
+  symbol:   class AllDisplayBehaviours
+  location: package com.simibubi.create.content.redstone.displayLink
+9 errors
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///workspaces/cccbridge-unofficialCreate6Support/fabric/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  /workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/create/behaviour/AnimatronicInteractionBehaviour.java:26: error: cannot find symbol
+  public class AnimatronicInteractionBehaviour extends MovingInteractionBehaviour {
+                                                       ^
+    symbol: class MovingInteractionBehaviour
+  /workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/create/display/SourceBlockDisplaySource.java:15: error: cannot find symbol
+  public class SourceBlockDisplaySource extends DisplaySource {
+                                                ^
+    symbol: class DisplaySource/workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/create/behaviour/LuaScrollValueBehaviour.java:10: error: cannot find symbol
+  import com.simibubi.create.foundation.utility.Components;
+                                               ^
+    symbol:   class Components
+    location: package com.simibubi.create.foundation.utility
+  /workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/create/behaviour/AnimatronicInteractionBehaviour.java:8: error: cannot find symbol
+  import com.simibubi.create.content.contraptions.behaviour.MovingInteractionBehaviour;
+                                                           ^
+    symbol:   class MovingInteractionBehaviour
+    location: package com.simibubi.create.content.contraptions.behaviour
+  /workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/create/behaviour/AnimatronicInteractionBehaviour.java:15: error: cannot find symbol
+  import com.simibubi.create.foundation.utility.Iterate;
+                                               ^
+    symbol:   class Iterate
+    location: package com.simibubi.create.foundation.utility
+  /workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/create/behaviour/AnimatronicInteractionBehaviour.java:16: error: cannot find symbol
+  import com.simibubi.create.foundation.utility.Lang;
+                                               ^
+    symbol:   class Lang
+    location: package com.simibubi.create.foundation.utility
+  /workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/create/display/SourceBlockDisplaySource.java:7: error: cannot find symbol
+  import com.simibubi.create.content.redstone.displayLink.source.DisplaySource;
+                                                                ^
+    symbol:   class DisplaySource
+    location: package com.simibubi.create.content.redstone.displayLink.source
+  /workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/minecraft/TweakedBlockItem.java:4: error: cannot find symbol
+  import com.simibubi.create.foundation.utility.LangNumberFormat;
+                                               ^
+    symbol:   class LangNumberFormat
+    location: package com.simibubi.create.foundation.utility
+  /workspaces/cccbridge-unofficialCreate6Support/fabric/src/main/java/cc/tweaked_programs/cccbridge/common/modloader/CCCBridge.java:7: error: cannot find symbol
+  import com.simibubi.create.content.redstone.displayLink.AllDisplayBehaviours;
+                                                         ^
+    symbol:   class AllDisplayBehaviours
+    location: package com.simibubi.create.content.redstone.displayLink
+  9 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.12/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 21s
+1 actionable task: 1 executed

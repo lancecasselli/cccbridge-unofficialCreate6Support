@@ -4,10 +4,10 @@ import cc.tweaked_programs.cccbridge.common.CCCRegistries;
 import cc.tweaked_programs.cccbridge.common.create.display.SourceBlockDisplaySource;
 import cc.tweaked_programs.cccbridge.common.create.display.TargetBlockDisplayTarget;
 import cc.tweaked_programs.cccbridge.common.minecraft.blockEntity.PeripheralBlockEntity;
-import com.simibubi.create.content.redstone.displayLink.AllDisplayBehaviours;
+import com.simibubi.create.api.behaviour.display.DisplaySource;
+import com.simibubi.create.api.behaviour.display.DisplayTarget;
 import dan200.computercraft.api.peripheral.PeripheralLookup;
 import net.fabricmc.api.ModInitializer;
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import org.slf4j.Logger;
@@ -23,8 +23,15 @@ public class CCCBridge implements ModInitializer {
         CCCRegistries.register();
 
         // Create stuff
-        AllDisplayBehaviours.assignBlockEntity(AllDisplayBehaviours.register(new ResourceLocation(MOD_ID, "source_block_display_source"), new SourceBlockDisplaySource()), (BlockEntityType<? extends BlockEntity>) CCCRegistries.SOURCE_BLOCK_ENTITY.get());
-        AllDisplayBehaviours.assignBlockEntity(AllDisplayBehaviours.register(new ResourceLocation(MOD_ID, "target_block_display_target"), new TargetBlockDisplayTarget()), (BlockEntityType<? extends BlockEntity>) CCCRegistries.TARGET_BLOCK_ENTITY.get());
+        DisplaySource.BY_BLOCK_ENTITY.register(
+            (BlockEntityType<? extends BlockEntity>) CCCRegistries.SOURCE_BLOCK_ENTITY.get(),
+            java.util.List.of(new SourceBlockDisplaySource())
+        );
+
+        DisplayTarget.BY_BLOCK_ENTITY.register(
+            (BlockEntityType<? extends BlockEntity>) CCCRegistries.TARGET_BLOCK_ENTITY.get(),
+            new TargetBlockDisplayTarget()
+        );
 
         // ComputerCraft stuff
         PeripheralLookup.get().registerFallback((world, pos, state, blockEntity, direction) -> {

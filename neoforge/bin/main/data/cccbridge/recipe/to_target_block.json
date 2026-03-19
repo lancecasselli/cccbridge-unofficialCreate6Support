@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "cccbridge:source_block"
+    }
+  ],
+  "result": {
+    "id": "cccbridge:target_block",
+    "count": 1
+  }
+}

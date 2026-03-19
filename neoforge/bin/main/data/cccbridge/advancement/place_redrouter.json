@@ -1,0 +1,34 @@
+{
+    "display": {
+        "title": "EMOTIONAL DAMAGE",
+        "description": "Build your own friend with mood swings.",
+        "icon": {
+            "item": "cccbridge:redrouter_block",
+            "id": "cccbridge:redrouter_block"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": true,
+        "hidden": false,
+        "background": "cccbridge:textures/gui/advancements/backgrounds/luarocks.png"
+    },
+    "criteria": {
+        "placed_redrouter": {
+            "trigger": "minecraft:placed_block",
+            "conditions": {
+                "location": [
+                    {
+                        "condition": "minecraft:location_check",
+                        "predicate": {
+                            "block": {
+                                "blocks": [
+                                    "cccbridge:redrouter_block"
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}
